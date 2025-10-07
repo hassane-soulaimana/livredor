@@ -1,0 +1,117 @@
+body, html {
+    min-height: 100vh;
+    background: #fff !important;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.accueil-table-text td, .accueil-table-text th {
+    color: #6b2e2e;
+    font-family: 'Merriweather', serif;
+    font-size: 1.1rem;
+}
+
+
+.fond4 {
+    background-color: #ffffff;
+    color: #424040;
+    font-family: 'Dancing Script', cursive;
+    margin: 0;
+    padding: 0;
+}
+
+
+.parent {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background-image: url("../images/pages-blanches.jpeg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+.text {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 30px 10px;
+    border-radius: 15px;
+    width: 98%;
+    max-width: 800px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Titre */
+.text h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2rem;
+    color: #424040;
+}
+
+/* Tableau */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 1.2rem;
+}
+
+table thead th {
+    border-bottom: 2px solid #424040;
+    padding-bottom: 10px;
+}
+
+table tbody tr {
+    border-bottom: 1px solid rgba(66, 64, 64, 0.3);
+}
+
+table td {
+    padding: 12px 8px;
+    vertical-align: top;
+}
+
+
+/* responsive*/
+@media (max-width: 900px) {
+    .text {
+        padding: 10px 2vw;
+        width: 99vw;
+        max-width: 99vw;
+    }
+    table td {
+        font-size: 1rem;
+        word-break: break-word;
+    }
+    .parent {
+        padding: 10px 2vw;
+    }
+}
+
+@media (max-width: 600px) {
+    .text {
+        padding: 5px 1vw;
+        width: 100vw;
+        max-width: 100vw;
+    }
+    table td, table th {
+        font-size: 0.95rem;
+        padding: 6px 2px;
+    }
+    .parent {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 5px 0;
+    }
+}
+
+
+
+
