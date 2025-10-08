@@ -8,7 +8,7 @@
     margin-bottom: 10px;
     font-size: 3rem;
 }
-/* Bloc image + texte bienvenue en haut */
+/* Image + Texte */
 .livre-accueil-image-bienvenue {
     display: flex;
     flex-direction: column;
@@ -259,51 +259,14 @@ footer {
     margin: 0 auto 24px auto;
     flex-wrap: wrap;
 }
-    /* Responsive design */
-    @media (max-width: 900px) {
-        article {
-            width: 98%;
-            padding: 10px;
-        }
-        .livre-accueil-livre {
-            flex-direction: column;
-            gap: 10px;
-            max-width: 98vw;
-        }
-    }
+.livre-accueil-livre img {
+    max-width: 200px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(107,46,46,0.10);
+    flex-shrink: 0;
+}
 
-    @media (max-width: 600px) {
-        nav {
-            flex-direction: column;
-            align-items: stretch;
-            padding: 10px 2px;
-        }
-        nav a {
-            font-size: 16px !important;
-            margin: 4px 0;
-            padding: 8px 4px;
-            width: 100%;
-            box-sizing: border-box;
-        }
-        .titre-accueil {
-            font-size: 2rem;
-        }
-        h1, h2 {
-            font-size: 1.5rem;
-        }
-        .livre-accueil-image-bienvenue img,
-        .livre-accueil-livre img {
-            max-width: 95vw;
-        }
-        form {
-            width: 98vw;
-            max-width: 98vw;
-            padding: 10px;
-        }
-        article {
-            padding: 5px;
-        }
-    }
 /* --- Burger menu --- */
 .nav-toggle {
     display: none;
@@ -331,12 +294,17 @@ footer {
     transition: 0.3s;
 }
 
-/* Responsive design */
+                        /* RESPONSIVE*/
+
+/* ----- Tablettes (≤ 900px) ----- */
 @media (max-width: 900px) {
+    /* Articles */
     article {
         width: 98%;
         padding: 10px;
     }
+    
+    /* Images accueil */
     .livre-accueil-livre {
         flex-direction: column;
         gap: 10px;
@@ -344,7 +312,9 @@ footer {
     }
 }
 
+/* ----- Mobile (≤ 600px) ----- */
 @media (max-width: 600px) {
+    /* Navigation classique (avant burger) */
     nav {
         flex-direction: column;
         align-items: stretch;
@@ -357,37 +327,34 @@ footer {
         width: 100%;
         box-sizing: border-box;
     }
+    
+    /* Typographie */
     .titre-accueil {
         font-size: 2rem;
     }
     h1, h2 {
         font-size: 1.5rem;
     }
+    
+    /* Images */
     .livre-accueil-image-bienvenue img,
     .livre-accueil-livre img {
         max-width: 95vw;
     }
+    
+    /* Formulaires */
     form {
         width: 98vw;
         max-width: 98vw;
         padding: 10px;
     }
+    
+    /* Articles */
     article {
         padding: 5px;
     }
-}
-
-.livre-accueil-livre img {
-    max-width: 200px;
-    height: auto;
-    border-radius: 8px;
-    box-shadow: 0 2px 8px rgba(107,46,46,0.10);
-    flex-shrink: 0;
-}
-
-
-
-@media (max-width: 600px) {
+    
+    /* Navbar Burger*/
     .nav-burger {
         display: flex;
     }
@@ -449,19 +416,4 @@ footer {
     }
 }
 
-@media (min-width: 601px) {
-    .nav-burger {
-        display: none !important;
-    }
-    .navbar-custom ul {
-        display: flex !important;
-        flex-direction: row;
-        position: static;
-        width: auto;
-        background: none;
-        box-shadow: none;
-    }
-    .navbar-custom ul li {
-        border-bottom: none;
-    }
-}
+

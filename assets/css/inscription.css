@@ -1,4 +1,9 @@
 /* Messages d'erreur et de succès */
+img
+{
+    width: 50px;
+}
+
 .error-message {
     color: #c0392b;
     font-weight: bold;
@@ -62,24 +67,28 @@ form {
     font-family: 'Qwigley', cursive;
     margin: 0 auto;
 }
+                                    /*RESPONSIVE */
+
+/* ----- Mobile (≤ 600px) ----- */
 @media (max-width: 600px) {
+    /* Formulaires */
     form {
         width: 98vw;
         max-width: 98vw;
         padding: 10px 2vw;
     }
+    
+    /* Typographie */
     h2 {
         font-size: 1.3rem;
         padding: 10px;
     }
+    
+    /* Layout */
     .incueil {
         flex-direction: column;
         align-items: stretch;
     }
 }
 
-img
-{
-    width: 50px;
-}
 

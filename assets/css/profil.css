@@ -1,3 +1,20 @@
+img
+{
+    width: 50px;
+}
+
+
+body, html {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+
 .fond3
 {
     background: #ffffff;
@@ -67,31 +84,22 @@ form input[type="submit"]:hover,
 form button:hover {
     background-color: #5a2525;
 }
+                                /*RESPONSIVE */
+
+/* ----- Mobile (≤ 600px) ----- */
 @media (max-width: 600px) {
+    /* Formulaires */
     form {
-        width: 98vw;
-        max-width: 98vw;
-        padding: 10px 2vw;
+        width: 588px;
+        max-width: 588px;
+        padding: 10px 12px;
     }
+    
+    /* Typographie */
     h2 {
         font-size: 1.3rem;
         padding: 10px;
     }
 }
 
-img
-{
-    width: 50px;
-}
-
-
-body, html {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-}
-
-main {
-    flex: 1;
-}
 

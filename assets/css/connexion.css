@@ -56,14 +56,21 @@ main {
 
 
 
+                                            /* RESPONSIVE */
+
+/* ----- Mobile (≤ 600px) ----- */
 @media (max-width: 600px) {
+    /* Formulaires */
     form {
-        width: 98vw;
-        max-width: 98vw;
-        padding: 10px 2vw;
+        width: 480px; 
+        max-width: 540px;  
+        padding: 10px 12px; 
+        margin-right: 50px;
     }
+    
+    /* Typographie */
     h2 {
-        font-size: 1.3rem;
+        font-size: 21px;
         padding: 10px;
     }
 }
